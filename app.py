@@ -25,7 +25,7 @@ def resolve_default_data_file() -> str:
 
 DATA_FILE = resolve_default_data_file()
 DATABASE_URL = (os.environ.get("DATABASE_URL") or "").strip()
-EDIT_PIN = os.environ.get("EDIT_PIN", "tnals1004")
+EDIT_PIN = os.environ.get("EDIT_PIN", "1004")
 TOKEN_SECRET = os.environ.get("TOKEN_SECRET", f"pubg-kill-match-{EDIT_PIN}")
 
 FILE_LOCK = threading.Lock()
