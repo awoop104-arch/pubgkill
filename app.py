@@ -3220,7 +3220,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
   <div class="wrap">
     <header>
       <div class="title-area">
-        <h1>PUBG SKL</h1>
+        <h1>PUBG KILL</h1>
         <span class="channel-pill" id="activeChannelBadge">채널 선택</span>
         <label class="dark-toggle-label" for="darkModeCheckbox">
           <input type="checkbox" id="darkModeCheckbox" />
